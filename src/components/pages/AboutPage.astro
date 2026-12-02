@@ -221,6 +221,9 @@ const t = translator(lang);
     justify-content: center;
     aspect-ratio: 1;
     padding: 7%;
+    /* Keeps each logo's mix-blend-mode contained to its own tile instead of
+       bleeding into neighboring grid cells (WebKit/Safari blend bug). */
+    isolation: isolate;
   }
 
   .lk-clients img {
