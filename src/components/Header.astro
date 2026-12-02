@@ -185,6 +185,11 @@ const lang = pageLang(path);
     border: 0;
     background: none;
     cursor: pointer;
+    /* Without this, Safari/iOS paints its native white button face over the
+       bars below, making the icon invisible. */
+    appearance: none;
+    -webkit-appearance: none;
+    border-radius: 0;
   }
 
   .site-header__burger span {
