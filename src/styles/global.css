@@ -92,10 +92,8 @@ ul {
   list-style: none;
 }
 
-/* Woodmart's page wrapper leaves 40px below the last content block */
 main {
   display: block;
-  padding-bottom: 40px;
 }
 
 .visually-hidden {
